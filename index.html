@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5b2380">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Casita de Lucy">
+  <meta name="description" content="La Casita de Lucy: un vestidor lleno de accesorios y un teatro para actuar.">
+  <title>La Casita de Lucy</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="app">
+    <section id="intro" class="scene active" aria-label="Inicio">
+      <div class="intro-curtain left"></div>
+      <div class="intro-curtain right"></div>
+      <div class="intro-content">
+        <div class="intro-stars">✨ 💜 ✨</div>
+        <h1>La Casita<br>de Lucy</h1>
+        <p class="intro-sub">Un lugar para vestirse, soñar y actuar</p>
+        <button class="btn primary big pulse-btn" type="button">🎭 ¡Entrar!</button>
+      </div>
+    </section>
+
+    <section id="house" class="scene" aria-label="La casa"></section>
+    <section id="wardrobe" class="scene" aria-label="Vestidor"></section>
+    <section id="theater" class="scene" aria-label="Teatro"></section>
+    <section id="stories" class="scene" aria-label="Rincón de Cuentos"></section>
+    <section id="memory" class="scene" aria-label="Memoria"></section>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

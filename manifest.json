@@ -1,0 +1,17 @@
+{
+  "name": "La Casita de Lucy",
+  "short_name": "Casita de Lucy",
+  "description": "Un vestidor lleno de accesorios y un teatro para actuar.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2b0f40",
+  "theme_color": "#5b2380",
+  "lang": "es",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
